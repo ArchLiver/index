@@ -1,0 +1,41 @@
+===========================================================================
+To play this demo. You will need the following:
+
+-DOOM2.WAD
+-Odamex (Version 12.3.0 or higher.)
+
+===========================================================================
+1. DOOM2.WAD.
+"DOOM2.WAD" is the IWAD for DOOM II, it holds all data, textures, maps, 
+music and sprites. To acquire it, you'll need to buy DOOM + DOOM II from
+Steam or GOG. (Preferably Steam)
+
+Steam: https://store.steampowered.com/app/2280/DOOM_DOOM_II/
+GOG: https://www.gog.com/en/game/doom_doom_ii
+
+2. Odamex (Version 12.3.0 or higher.)
+
+This specific demo was recorded with Odamex. So, you'll need to install
+Odamex in order to play the demo.
+
+Download: https://github.com/odamex/odamex/releases/latest
+
+There are downloads for Windows, Mac & Linux. I assume most of you are
+using windows, so I'd install either the "win32" or "win64" branches.
+You can figure out which branch to install by doing this.
+
+Windows Settings > System > About and it should say either 32 or 64 bit
+under the "System Type" column.
+
+After you've installed Odamex, extract the contents into a new Odamex
+directory and copy over the recorded demo-file into your Odamex
+directory too. Now, you just have to drag and drop the demo-file onto
+Odamex and it should start playing the demo-file. Odamex should
+auto-detect your Steam or GOG directory of DOOM + DOOM II; so you
+shouldn't come across any problems. If you do come across any issues,
+and if you know me outside of this site, I could help you out if needed.
+
+==========================================================================
+-ArchLiver.
+
+:)
