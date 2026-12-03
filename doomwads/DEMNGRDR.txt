@@ -1,0 +1,58 @@
+===========================================================================
+Advanced engine needed  : Vanilla Compatible.
+Primary purpose         : Singleplayer + Co-op + Deathmatch.
+===========================================================================
+Title                   : Demon Grinder.
+Filename                : DMNGRDR.WAD
+Release date            : December 3rd 2026.
+Author                  : ArchLiver.
+Email Address           : ArchDoomAddict@gmail.com
+Other Files By Author   : I can't name 'em all!
+Description             : This map is a small map I made in about 3 hours
+                          that supports all gamemodes (Singleplayer, Co-op
+                          & Deathmatch.), the map offers 5-10 minutes of
+                          gameplay with all difficulties implemented; 
+                          However, Ultra Violence isn't too challenging
+                          though — so don't expect some gauntlet that'll
+                          eat you for breakfast...
+                          Have fun!
+
+                          -Arch                                                  
+Additional Credits to   : Midi File: bitmidi.com/nine-inch-nails-ruiner-mid
+===========================================================================
+* What is included *
+
+New levels              : 1
+Sounds                  : No.
+Music                   : Yes.
+Graphics                : No.
+Dehacked/BEX Patch      : No.
+Demos                   : No.
+Other                   : ENDOOM.
+Other files required    : No.
+
+
+* Play Information *
+
+Game                    : DOOM2
+Map #                   : MAP01
+Single Player           : Yes.
+Cooperative 2-4 Player  : Yes.
+Deathmatch 2-4 Player   : Yes, frag away!
+Other game styles       : No.
+Difficulty Settings     : Yep — Real easy though.
+                          
+
+
+* Construction *
+
+Base                    : Built from scratch.
+Build Time              : 3 Hours.
+Editor(s) used          : Ultimate DOOM Builder, SLADE3, ENDEDIT
+Known Bugs              : None, but contact me if you find any.
+May Not Run With        : Didn't anybody tell you to not run around
+                          with a WAD file in your hand?
+Tested With             : DSDA-Doom, MS-DOS Executables.
+
+* Copyright / Permissions *
+You may NOT use this file as a base to build additional levels.
