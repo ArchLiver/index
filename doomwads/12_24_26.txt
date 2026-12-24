@@ -1,0 +1,93 @@
+===========================================================================
+Advanced engine needed  : Limit-Removing.
+Primary purpose         : Single + coop play
+===========================================================================
+Title                   : ArchLiver's Jolly Christmas Special!
+Filename                : 12_24_26.WAD
+Release date            : December 24th 2026
+Author                  : ArchLiver
+Email Address           : archdoomaddict@gmail.com
+Other Files By Author   : ArchLiver's Spooky Halloween Special was my most
+                          recent one.
+
+Description             : Alright, it's that time of year again where I
+                          gotta' make another Christmas map; so, here it is!
+                          
+                          I present... "ArchLiver's Jolly Christmas
+                          Special!". This one blows my past Christmas WADs
+                          far, far away. I was in crunch-mode trying to get
+                          this thing released by Christmas Eve, and I'm so
+                          glad I got it all done.
+                          
+                          Anyways, this is a 10-20 minute map that takes
+                          place in the north pole. Your goal is to stop the
+                          Demonic forces from ruining Christmas. They've
+                          infiltrated the north pole and have brainwashed all
+                          the elves and Mall-Santa's against you (Yes,
+                          mall-Santa's are hired by the north pole; don't
+                          question it, it's for the narrative). Yet again,
+                          Doomguy is gonna have to hands dirty; all the
+                          children (Naughty or Nice) are depending on you!
+                          
+                          WARNING: Beware of Ultra Violence.
+
+Additional Credits to   : Resource Pack:              
+                          doomworld.com/forum/topic/92010/
+                          
+                          Midi: 
+                          bitmidi.com/christmas-time-mid 
+                          bitmidi.com/have-yourself-a-merry-little-christmas-1-mid
+===========================================================================
+* What is included *
+
+New levels              : 1
+Sounds                  : Yes
+Music                   : Yes
+Graphics                : Yes
+Dehacked/BEX Patch      : Yes
+Demos                   : No
+Other                   : ENDOOM & Menu Graphics.
+Other files required    : None
+
+
+* Play Information *
+
+Game                    : Doom 2
+Map #                   : MAP01
+Single Player           : Designed for
+Cooperative 2-4 Player  : Designed for
+Deathmatch 2-4 Player   : No
+Other game styles       : None
+Difficulty Settings     : Yes
+
+
+* Construction *
+
+Base                    : Built from scratch.
+Build Time              : ~7-9 Hours across a 2-week span.
+Editor(s) used          : Ultimate Doom Builder, Slade3, ENDEDIT and
+                          DoomWord.
+Known Bugs              : None that I know of... Let me know if you find any
+                          though.
+May Not Run With        : Wolfenstein 3D.
+Tested With             : DSDA-Doom. 
+
+
+* Copyright / Permissions *
+
+This work is licensed under the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License. To view a
+copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/
+
+You are free to copy and redistribute the material in any medium or format.
+If you do so, you must give appropriate credit, provide a link to the
+license, and indicate if changes were made. You may do so in any reasonable
+manner, but not in any way that suggests the licensor endorses you or your
+use. You may not use the material for commercial purposes. If you remix,
+transform, or build upon the material, you may not distribute the modified
+material.
+
+* Where to get the file that this text file describes *
+
+The Usual: ftp://archives.gamers.org/pub/idgames/ and mirrors
+Web sites: https://archliver.github.io/index/
